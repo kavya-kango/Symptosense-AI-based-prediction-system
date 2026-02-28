@@ -49,7 +49,14 @@ chat_model = ChatGroq(
 # Create Prompt Template
 prompt = ChatPromptTemplate.from_messages(
     [
-        ("system", system_prompt),
+        ("system", 
+         """You are a helpful medical assistant.
+         
+Use the following context to answer the question.
+
+Context:
+{context}
+"""),
         ("human", "{input}"),
     ]
 )

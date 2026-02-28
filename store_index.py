@@ -6,7 +6,7 @@ from pinecone import Pinecone
 from pinecone import ServerlessSpec 
 from langchain_pinecone import PineconeVectorStore
 
-load_dotenv(dotenv_path="/home/anshika22/Downloads/Medical-Chatbot/.env")
+load_dotenv(dotenv_path="C:\\Users\\DELL\\Medical-Chatbot-\\.env")
 
 
 PINECONE_API_KEY=os.environ.get('PINECONE_API_KEY')
@@ -23,7 +23,7 @@ text_chunks=text_split(filter_data)
 embeddings = download_hugging_face_embeddings()
 
 pinecone_api_key = PINECONE_API_KEY
-pc = Pinecone(api_key="pcsk_6zS5Q8_HrHbAovaaHNszkMazFeE7gPH5N3u3eosEAPhGXTWDobEiAKaGgGRNN33GWx5UyS")
+pc = Pinecone(api_key="pcsk_264ohN_SBaWo9Xc1M7GwN8W8ZgETcFu5KBNgZXxUho9912SPJCJWAAvRXyPcY2pcYazrCm")
 
 
 index_name = "symptosense"  # change if desired
